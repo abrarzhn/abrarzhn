@@ -8,7 +8,7 @@ I build and evaluate machine learning systems, with a particular interest in emb
 
 [EdgeBench — inference benchmark analyzer](https://abrarzhn.github.io/edgebench/) · [Source and tests](https://github.com/abrarzhn/edgebench)
 
-A standalone, browser-local engineering tool that analyzes inference measurements, compares device configurations and flags LLM prompt-latency jumps. Includes 366 historical device measurements and a tested analytical core.
+A standalone, browser-local engineering tool for comparing Qualcomm QNN/Genie, llama.cpp and vLLM benchmark results. Includes 366 genuine KAIST timing measurements, separate latency and throughput metrics, chart/report exports, and a tested analytical core.
 
 ## Selected engineering work
 
