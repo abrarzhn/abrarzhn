@@ -4,6 +4,12 @@ KAIST | B.S. Electrical Engineering & Business and Technology Management
 
 I build and evaluate machine learning systems, with a particular interest in embedded AI, physical sensing, and evidence-driven engineering decisions. My projects span normal-only machine fault detection, accelerator deployment, computational optics, and statistical analysis.
 
+## Live application
+
+[EdgeBench — inference benchmark analyzer](https://abrarzhn.github.io/edgebench/) · [Source and tests](https://github.com/abrarzhn/edgebench)
+
+A standalone, browser-local engineering tool that analyzes inference measurements, compares device configurations and flags LLM prompt-latency jumps. Includes 366 historical device measurements and a tested analytical core.
+
 ## Selected engineering work
 
 | Project | Technical evidence |
