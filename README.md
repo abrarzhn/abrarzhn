@@ -1,19 +1,27 @@
 # Mohammad Abrar Zahin
 
-KAIST · B.S. Electrical Engineering & Business and Technology Management
+KAIST | B.S. Electrical Engineering & Business and Technology Management
 
-I build and evaluate applied AI and engineering systems, from model research to physical hardware deployment. My work connects machine learning, quantitative analysis and engineering decision-making.
+I build and evaluate machine learning systems, with a particular interest in embedded AI, physical sensing, and evidence-driven engineering decisions. My projects span normal-only machine fault detection, accelerator deployment, computational optics, and statistical analysis.
 
-## Featured work
+## Selected engineering work
 
-| Project | Selected engineering results |
+| Project | Technical evidence |
 |---|---|
-| [Industrial Acoustic Anomaly Detection](https://github.com/abrarzhn/industrial-acoustic-anomaly-detection) | Independently developed a normal-only machine-fault detection system. 97.83% ROC-AUC and 93.65% standardized partial AUC on a historical official DCASE evaluation cohort of 7,103 recordings. |
-| [EdgeForm: On-device Computer Vision](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/edge-ai) | Developed the core vision pipeline on RUBIK Pi 3; 2.17× throughput on the matched squat recording and 79.94% fewer detector calls across two recordings. |
-| [Qualcomm HTP Inference Profiling](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/hardware-benchmark) | Verified quantized model execution on physical hardware: 1.89 ms mean latency and 359 inferences/s. Original profiling traces and analysis code are public. |
+| [Industrial acoustic anomaly detection](https://github.com/abrarzhn/industrial-acoustic-anomaly-detection) | Independent capstone: 97.83% historical official ROC-AUC across 7,103 recordings; controlled representation-learning studies, normal-reference scoring, verified replay and portable tests. |
+| [EdgeForm: on-device exercise analysis](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/edge-ai) | Adaptive vision scheduling on RUBIK Pi 3: 2.17× squat-processing throughput and 79.94% fewer detector calls across two recordings. |
+| [Embedded LLM: SmolLM2 on Qualcomm HTP](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/llm-prefill) | W8A16 quantization, ONNX cache remapping, context compilation and 68 original runtime profiles; prefill-boundary latency analysis. |
+| [Physical accelerator benchmarking](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/hardware-benchmark) | INT8 classification at 1.89 ms mean device execution latency; 300 archived execution events and independent verification. |
+| [Computational imaging and VR](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/imaging) | Measured optical PSF, 3,000 GPU optimization updates, 25.17 dB held-out image reconstruction and a runnable optical restoration demo. |
+| [Tuition and earnings modelling](https://github.com/abrarzhn/engineering-programming-portfolio/tree/main/tuition-earnings) | Team analysis of 1,360 US institutions, robust regression and held-out prediction; public aggregate dataset and independent reproducibility audit. |
 
-[Explore the full engineering portfolio](https://github.com/abrarzhn/engineering-programming-portfolio) for computational imaging, VR optics, wage-panel econometrics, credit-account modelling and 28 nm device simulation.
+Historical results, experimental scope, team attribution and reproduction instructions are documented in the project pages.
 
-Both repositories contain selected original implementations, measured historical results and portable verification suites. Together, 63 regression tests passed during portfolio preparation.
+## Technical range
 
-**Technical focus:** Python · machine learning · computer vision · embedded AI · numerical computing · econometrics
+- Applied ML: PyTorch, NumPy, scikit-learn, signal processing, computer vision and anomaly detection.
+- Embedded systems: Python, C, Linux, ONNX, Qualcomm QAIRT/QNN, model quantization and profiling.
+- Computational engineering: optical reconstruction, numerical methods, VR geometry, Silvaco TCAD.
+- Data analysis: pandas, SciPy, statsmodels, R, econometrics and reproducible evaluation.
+
+[Explore my complete engineering portfolio](https://github.com/abrarzhn/engineering-programming-portfolio) for the implementations, measured evidence, standalone demos and verification suites.
